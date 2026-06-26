@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang='vi'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Anh xin lỗi ❤️</title>
+<style>
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ff9ecb,#ffd6e7);height:100vh;overflow:hidden;display:flex;justify-content:center;align-items:center}
+.box{background:#fff;padding:40px;border-radius:20px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.2);max-width:500px;width:90%}
+button{padding:14px 28px;border:none;border-radius:12px;font-size:20px;cursor:pointer}
+#yes{background:#ff4d88;color:#fff}#no{position:absolute;background:#555;color:#fff}
+#result{display:none}.heart{position:fixed;top:-20px;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh);opacity:0}}
+</style></head><body>
+<div class='box' id='q'><h1>🥺 Xin lỗi em...</h1><p>Cho anh xin lỗi nhé ❤️</p><button id='yes'>❤️ Đồng ý</button><button id='no'>💔 Từ chối</button></div>
+<div class='box' id='result'><h2>🥰</h2><p>Cảm ơn vợ đã tha lỗi cho anh ❤️<br><br>Anh hứa sẽ không làm em buồn nữa.<br>Yêu vợ nhiều lắm 💕</p></div>
+<script>
+const no=document.getElementById('no');
+function mv(){no.style.left=Math.random()*(innerWidth-120)+'px';no.style.top=Math.random()*(innerHeight-60)+'px'}
+no.onmouseover=mv;no.onclick=mv;no.ontouchstart=(e)=>{e.preventDefault();mv()};mv();
+document.getElementById('yes').onclick=()=>{q.style.display='none';result.style.display='block';setInterval(()=>{let h=document.createElement('div');h.className='heart';h.innerHTML='❤️';h.style.left=Math.random()*100+'vw';h.style.fontSize=(20+Math.random()*20)+'px';h.style.animationDuration=(3+Math.random()*3)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),6000)},200)}
+</script></body></html>
